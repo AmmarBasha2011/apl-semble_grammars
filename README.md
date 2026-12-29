@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة semble_grammars للغة APL
 
 مكتبة semble_grammars للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `semble_grammars`.
